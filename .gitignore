@@ -1,0 +1,29 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Log / geçici ---
+*.log
+server.log
+*.tmp
+
+# --- Gizli / sır (ASLA commit edilmez) ---
+.env
+.env.*
+*.key
+*.pem
+serviceAccount*.json
+firebase-adminsdk*.json
+*credentials*.json
+secrets.json
+
+# --- OS / editör ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
